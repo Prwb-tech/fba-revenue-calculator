@@ -14,7 +14,7 @@
 </p>
 
 <p align="center">
-  <img src="assets/screenshot-amazon-page.png" alt="Amazon FBA revenue calculator Chrome extension showing FBA fees and profit on an Amazon product page" width="100%">
+  <img src="screenshot-amazon-page.png" alt="Amazon FBA revenue calculator Chrome extension showing FBA fees and profit on an Amazon product page" width="100%">
 </p>
 
 **FBA Revenue Calculator** is a free **Amazon FBA revenue calculator** Chrome extension. Open any Amazon product page and instantly see your estimated revenue, Amazon fees, net profit per unit, ROI and margin. No spreadsheets, no copy-pasting.
@@ -48,7 +48,7 @@ Use it to research new products, compare suppliers, or check the margins of an e
 No listing yet? Switch to manual mode, choose **US · USD** or **UK · GBP**, and enter the sale price, product cost, category, size and weight. You get the same profit, ROI and margin breakdown, which makes it a handy **Amazon FBA profit calculator** for sourcing decisions.
 
 <p align="center">
-  <img src="assets/screenshot-manual-mode.png" alt="FBA revenue calculator manual mode: US and UK, sale price, product cost, size, weight and Amazon fees" width="420">
+  <img src="screenshot-manual-mode.png" alt="FBA revenue calculator manual mode: US and UK, sale price, product cost, size, weight and Amazon fees" width="420">
 </p>
 
 ## Fee breakdown
@@ -60,7 +60,7 @@ See exactly where your money goes. The calculator works as an **Amazon FBA fee c
 - **Monthly storage fee**: based on volume and months in storage
 
 <p align="center">
-  <img src="assets/screenshot-fees-breakdown.png" alt="Amazon FBA fee calculator breakdown: referral fee, FBA fulfillment fee, monthly storage" width="560">
+  <img src="screenshot-fees-breakdown.png" alt="Amazon FBA fee calculator breakdown: referral fee, FBA fulfillment fee, monthly storage" width="560">
 </p>
 
 ## Installation
